@@ -1,0 +1,39 @@
+:root{color-scheme:dark;font-family:system-ui,sans-serif;color:#f5ebdf;background:#17182d;line-height:1.65}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:radial-gradient(ellipse at 55% 0,#393050 0,transparent 65%)}
+.shell{width:min(100% - 2rem,62rem);margin:auto;padding:clamp(1.5rem,6vw,4rem) 0 1.5rem}
+.hero{text-align:center}
+.eyebrow{color:#efc98c;font-size:.88rem;letter-spacing:.12em;margin:.25rem 0}
+h1{font-family:Georgia,"Hiragino Mincho ProN",serif;font-size:clamp(2rem,7vw,4rem);line-height:1.2;margin:.45rem 0 1rem}
+.hero p:not(.eyebrow){color:#e0d9ec}
+.guides{display:block;width:min(22rem,95%);height:auto;margin:1.5rem auto}
+.content{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1rem;align-items:start;max-width:54rem;margin:auto}
+.card{background:#23243d;border:1px solid #625877;border-radius:1.15rem;padding:clamp(1rem,4vw,1.65rem);box-shadow:0 12px 30px #0c0c1a55;min-width:0}
+h2{font-size:1.42rem;line-height:1.4;margin:0 0 .85rem;overflow-wrap:anywhere}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:.7rem}
+label{display:block;margin-bottom:.3rem}
+input,button{font:inherit;width:100%;min-width:0;border-radius:.55rem;padding:.6rem .7rem}
+input{background:#191a31;color:#fff4e7;border:1px solid #83758d}
+input[aria-invalid="true"]{border-color:#ffb4b9}
+button{margin-top:.8rem;border:0;background:#f0c989;color:#251c2b;font-weight:750;cursor:pointer}
+button:disabled{opacity:.68;cursor:default}
+:focus-visible{outline:2px solid #a8ede3;outline-offset:4px}
+.field-error{display:block;color:#ffb4b9}
+.privacy,.source,footer{font-size:.88rem;color:#d6ccdf}
+#status:empty{display:none}
+#status{color:#ffdc9f}
+.rank{font-size:1.12rem;color:#efc98c;margin:.3rem 0}
+.heading{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-bottom:.85rem}
+.heading h2{margin:0}
+.owl{width:clamp(4.5rem,22vw,6.5rem);height:auto}
+.fortune{display:grid;grid-template-columns:clamp(5rem,24vw,7.5rem) minmax(0,1fr);gap:.8rem;align-items:start}
+.fairy{width:100%;height:auto}
+h3{font-size:.95rem;color:#85ceca;margin:.7rem 0 .1rem}
+h3+p{margin:0}
+.meal-label{color:#efc98c;font-weight:750;border-top:1px solid #625877;padding-top:.9rem;margin:1.1rem 0 .3rem}
+.dragon{display:block;width:clamp(5.5rem,28vw,8rem);height:auto;margin:.5rem 0 0 auto}
+a{color:#abe6db;text-underline-offset:.2em}
+#credit{display:block;margin-top:.65rem}
+footer{text-align:center;margin:1.25rem auto 0;max-width:52rem}
+#point{white-space:pre-line}

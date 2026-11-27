@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17182d">
+  <title>星のごはん便り | 運勢＆おすすめ食事提案</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script type="module" src="{{ url_for('static', filename='app.mjs') }}"></script>
+</head>
+<body>
+  <main class="shell">
+    <section class="hero" aria-labelledby="title">
+      <p class="eyebrow">運勢＆おすすめ食事提案</p>
+      <h1 id="title">星のごはん便り</h1>
+      <p>生年月日から運勢を占い、<br>開運ごはんを届けます。</p>
+      <img class="guides" src="{{ url_for('static', filename='guides.webp') }}" alt="" width="1082" height="362">
+    </section>
+    <div class="content">
+      <section class="card">
+        <div class="heading">
+          <h2>運勢を占う</h2>
+          <img class="owl" src="{{ url_for('static', filename='owl.webp') }}" alt="" width="311" height="312">
+        </div>
+        <form id="fortune" autocomplete="off">
+          <div class="fields">
+            <div>
+              <label for="birth">生年月日</label>
+              <input type="date" id="birth" required aria-describedby="birth-error">
+              <small id="birth-error" class="field-error"></small>
+            </div>
+            <div>
+              <label for="target">占う日</label>
+              <input type="date" id="target" required aria-describedby="target-error">
+              <small id="target-error" class="field-error"></small>
+            </div>
+          </div>
+          <button id="submit" type="submit" disabled>運勢とおすすめを見る</button>
+          <noscript>このアプリの操作にはJavaScriptをオンにしてください。</noscript>
+        </form>
+        <p id="status" role="status" aria-live="polite"></p>
+        <p class="privacy">生年月日はブラウザ宇宙への問いかけに使います。同じ日付で占うと、当日中は同じ一品を表示します。</p>
+      </section>
+      <section class="card result" id="result" aria-labelledby="meal" hidden tabindex="-1">
+        <p class="eyebrow" id="result-date"></p>
+        <div class="fortune">
+          <img class="fairy" src="{{ url_for('static', filename='fairy.webp') }}" alt="" width="324" height="353">
+          <div>
+            <p class="rank" id="rank"></p>
+            <h3>運勢の解説</h3>
+            <p id="commentary"></p>
+            <h3>開運のヒント</h3>
+            <p id="hint"></p>
+          </div>
+        </div>
+        <p class="meal-label">本日の開運ごはん</p>
+        <h2 id="meal"></h2>
+        <h3>料理の開運ポイント</h3>
+        <p id="point"></p>
+        <p id="source-info" class="source"></p>
+        <a id="source" target="_blank" rel="noopener noreferrer" hidden>楽天レシピで作り方を見る</a>
+        <small id="credit" hidden>レシピ情報提供 <a href="https://webservice.rakuten.co.jp/" target="_blank" rel="noopener noreferrer">楽天ウェブサービス</a></small>
+        <img class="dragon" src="{{ url_for('static', filename='dragon.webp') }}" alt="" width="321" height="352">
+      </section>
+    </div>
+    <footer>占いと食事提案は娯楽・一般情報です。食事制限やアレルギーがある場合は、原材料をご確認ください。</footer>
+  </main>
+</body>
+</html>

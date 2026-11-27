@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: hoshi-gohan
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --no-control-socket --bind 0.0.0.0:$PORT --workers 1 --threads 4 app:app
+    healthCheckPath: /healthz
+    envVars:
+      - key: RAKUTEN_APPLICATION_ID
+        sync: false
+      - key: RAKUTEN_ACCESS_KEY
+        sync: false
